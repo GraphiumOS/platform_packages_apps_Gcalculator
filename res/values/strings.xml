@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">Calculator</string>
+    <string name="btn_clear">AC</string>
+    <string name="btn_parentheses">( )</string>
+    <string name="btn_percent">%</string>
+    <string name="btn_divide">÷</string>
+    <string name="btn_multiply">×</string>
+    <string name="btn_minus">−</string>
+    <string name="btn_plus">+</string>
+    <string name="btn_equals">=</string>
+    <string name="btn_dot">.</string>
+    <string name="btn_delete"></string>
+    <string name="btn_factorial">!</string>
+    <string name="btn_radians">Rad</string>
+    <string name="btn_inverse">Inv</string>
+    <string name="btn_e">e</string>
+    <string name="btn_degrees">Deg</string>
+    <string name="btn_asin">sin⁻¹</string>
+    <string name="btn_acos">cos⁻¹</string>
+    <string name="btn_atan">tan⁻¹</string>
+    <string name="btn_exp">eˣ</string>
+    <string name="btn_pow10">10ˣ</string>
+    <string name="btn_square">x²</string>
+    <string name="btn_sin">sin</string>
+    <string name="btn_cos">cos</string>
+    <string name="btn_tan">tan</string>
+    <string name="btn_sqrt">√</string>
+    <string name="btn_log">log</string>
+    <string name="btn_ln">ln</string>
+    <string name="btn_power">^</string>
+    <string name="btn_pi">π</string>
+    <string name="calc_error">Error</string>
+    <string name="expression_hint"></string>
+    <string name="toggle_scientific_buttons">Toggle scientific functions</string>
+    <string name="history">History</string>
+    <string name="history_empty">No calculations yet</string>
+    <string name="history_clear">Clear history</string>
+    <string name="copy_result">Copy result</string>
+    <string name="paste">Paste</string>
+    <string name="copied">Copied %s</string>
+    <string name="paste_empty">Nothing to paste</string>
+    <string name="bases">Other bases</string>
+    <string name="bases_not_integer">Only whole numbers can be shown in other bases</string>
+    <string name="unit_converter">Unit converter</string>
+    <string name="converter_value">Value</string>
+</resources>

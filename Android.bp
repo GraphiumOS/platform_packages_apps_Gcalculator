@@ -1,0 +1,59 @@
+// GraphiumOS Gcalculator (com.graphium.calculator), built from source.
+// Installed to /product with its own per-app release signing key (keys/apps/gcalculator)
+// so it can be updated independently via Gappstore without a full OS OTA.
+// Included by vendor/graphium/config/common.mk.
+
+android_app {
+    name: "Gcalculator",
+    srcs: [
+        "src/**/*.kt",
+        "src/**/*.java",
+        "libs/exp4j/**/*.java",
+    ],
+    resource_dirs: ["res"],
+    manifest: "AndroidManifest.xml",
+
+    sdk_version: "current",
+    product_specific: true,
+    min_sdk_version: "24",
+    target_sdk_version: "36",
+
+    overrides: [
+        "ExactCalculator",
+        "G_calculator",
+    ],
+
+    // Same as the Android Studio build (isMinifyEnabled = false).
+    optimize: {
+        enabled: false,
+    },
+
+    kotlincflags: [
+        "-opt-in=androidx.compose.material3.ExperimentalMaterial3Api",
+        "-opt-in=androidx.compose.material3.ExperimentalMaterial3ExpressiveApi",
+        "-opt-in=androidx.compose.foundation.ExperimentalFoundationApi",
+        "-opt-in=androidx.compose.foundation.layout.ExperimentalLayoutApi",
+    ],
+
+    static_libs: [
+        "androidx.core_core-ktx",
+        "androidx.appcompat_appcompat",
+        "com.google.android.material_material",
+        "androidx.activity_activity-ktx",
+        "androidx.activity_activity-compose",
+        "androidx.compose.animation_animation",
+        "androidx.compose.animation_animation-core",
+        "androidx.compose.foundation_foundation",
+        "androidx.compose.material3_material3",
+        "androidx.compose.material_material-icons-extended",
+        "androidx.compose.runtime_runtime",
+        "androidx.compose.ui_ui",
+        "androidx.compose.ui_ui-graphics",
+        "androidx.graphics_graphics-shapes",
+        "androidx-constraintlayout_constraintlayout",
+        "androidx.recyclerview_recyclerview",
+        "androidx.annotation_annotation",
+        "androidx.lifecycle_lifecycle-runtime-ktx",
+        "androidx.lifecycle_lifecycle-runtime-compose",
+    ],
+}
